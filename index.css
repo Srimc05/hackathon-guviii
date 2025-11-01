@@ -1,0 +1,193 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==============================
+   Healthcare AI Color System
+   Deep graphite + scientific teal + emerald accent
+   ============================== */
+
+@layer base {
+  :root {
+    /* Core Backgrounds */
+    --background: 0 0% 100%;
+    --foreground: 210 10% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 10% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 10% 15%;
+
+    /* Primary (Spotify Green tone for key actions) */
+    --primary: 142 64% 42%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 142 64% 35%;
+
+    /* Secondary (Deep teal for structure and sidebar/nav) */
+    --secondary: 182 60% 25%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Muted neutral surfaces */
+    --muted: 210 15% 96%;
+    --muted-foreground: 210 10% 45%;
+
+    /* Accent (Aqua tone for molecular highlights, charts, etc.) */
+    --accent: 170 90% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Status tones */
+    --success: 160 70% 40%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 90% 55%;
+    --warning-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders and inputs */
+    --border: 210 15% 88%;
+    --input: 210 15% 88%;
+    --ring: 142 64% 42%;
+
+    /* Rounded corners */
+    --radius: 0.75rem;
+
+    /* Sidebar */
+    --sidebar-background: 182 45% 97%;
+    --sidebar-foreground: 210 15% 25%;
+    --sidebar-primary: 142 64% 42%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 182 25% 92%;
+    --sidebar-accent-foreground: 182 70% 25%;
+    --sidebar-border: 210 15% 85%;
+    --sidebar-ring: 142 64% 42%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(142 64% 42%) 0%, hsl(182 60% 25%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(170 90% 45%) 0%, hsl(142 64% 42%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(182 60% 25%) 0%, hsl(170 90% 45%) 50%, hsl(142 64% 42%) 100%);
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(210 15% 15% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(210 15% 15% / 0.1), 0 2px 4px -2px hsl(210 15% 15% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(210 15% 15% / 0.1), 0 4px 6px -4px hsl(210 15% 15% / 0.1);
+    --shadow-xl: 0 20px 25px -5px hsl(210 15% 15% / 0.1), 0 8px 10px -6px hsl(210 15% 15% / 0.1);
+  }
+
+  /* ==============================
+     DARK THEME
+     ============================== */
+  .dark {
+    --background: 210 15% 7%;
+    --foreground: 0 0% 98%;
+
+    --card: 210 15% 10%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 210 15% 10%;
+    --popover-foreground: 0 0% 98%;
+
+    /* Primary */
+    --primary: 142 64% 45%;
+    --primary-foreground: 210 15% 10%;
+    --primary-hover: 142 64% 38%;
+
+    /* Secondary */
+    --secondary: 182 60% 20%;
+    --secondary-foreground: 170 40% 75%;
+
+    /* Muted */
+    --muted: 210 20% 12%;
+    --muted-foreground: 210 10% 65%;
+
+    /* Accent */
+    --accent: 170 90% 50%;
+    --accent-foreground: 210 15% 10%;
+
+    /* Status */
+    --success: 160 70% 40%;
+    --success-foreground: 210 15% 10%;
+    --warning: 38 90% 60%;
+    --warning-foreground: 210 15% 10%;
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders */
+    --border: 210 15% 18%;
+    --input: 210 15% 18%;
+    --ring: 142 64% 45%;
+
+    /* Sidebar */
+    --sidebar-background: 210 15% 10%;
+    --sidebar-foreground: 0 0% 90%;
+    --sidebar-primary: 142 64% 45%;
+    --sidebar-primary-foreground: 210 15% 10%;
+    --sidebar-accent: 182 25% 18%;
+    --sidebar-accent-foreground: 170 50% 70%;
+    --sidebar-border: 210 15% 18%;
+    --sidebar-ring: 142 64% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+
+  h1 {
+    @apply text-4xl lg:text-5xl;
+  }
+
+  h2 {
+    @apply text-3xl lg:text-4xl;
+  }
+
+  h3 {
+    @apply text-2xl lg:text-3xl;
+  }
+}
+
+@layer utilities {
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .gradient-accent {
+    background: var(--gradient-accent);
+  }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .shadow-sm {
+    box-shadow: var(--shadow-sm);
+  }
+
+  .shadow-md {
+    box-shadow: var(--shadow-md);
+  }
+
+  .shadow-lg {
+    box-shadow: var(--shadow-lg);
+  }
+
+  .shadow-xl {
+    box-shadow: var(--shadow-xl);
+  }
+}
+
+body {
+  @apply font-sans;
+}
